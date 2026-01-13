@@ -1,0 +1,46 @@
+Date,Description,Transaction Type,Amount,Balance
+2025-03-01,Opening Balance,Credit,0.00,8200.00
+2025-03-02,Walmart Supercenter,Debit,-185.45,8014.55
+2025-03-03,Apple Music Subscription,Debit,-10.99,8003.56
+2025-03-04,Shell Gas Station,Debit,-47.20,7956.36
+2025-03-05,Netflix Subscription,Debit,-15.99,7940.37
+2025-03-06,Uber Eats,Debit,-32.80,7907.57
+2025-03-07,Gym Membership Subscription,Debit,-45.00,7862.57
+2025-03-08,Electricity Bill,Debit,-132.75,7729.82
+2025-03-09,Salary Credit,Credit,2800.00,10529.82
+2025-03-10,Amazon Marketplace,Debit,-214.60,10315.22
+2025-03-11,Spotify Subscription,Debit,-9.99,10305.23
+2025-03-12,Pharmacy CVS,Debit,-38.25,10266.98
+2025-03-13,Water Utility Bill,Debit,-49.90,10217.08
+2025-03-14,YouTube Premium Subscription,Debit,-13.99,10203.09
+2025-03-15,Restaurant Dining,Debit,-84.30,10118.79
+2025-03-16,Google Workspace Subscription,Debit,-18.00,10100.79
+2025-03-17,Chevron Gas Station,Debit,-53.10,10047.69
+2025-03-18,Online Course Platform,Debit,-149.00,9898.69
+2025-03-19,Dropbox Subscription,Debit,-11.99,9886.70
+2025-03-20,ATM Cash Withdrawal,Debit,-300.00,9586.70
+2025-03-21,Disney+ Subscription,Debit,-10.99,9575.71
+2025-03-22,Target Store,Debit,-127.60,9448.11
+2025-03-23,Internet Service Provider,Debit,-75.00,9373.11
+2025-03-24,Microsoft 365 Subscription,Debit,-12.99,9360.12
+2025-03-25,Freelance Income,Credit,1200.00,10560.12
+2025-03-26,Costco Wholesale,Debit,-342.80,10217.32
+2025-03-27,Apple iCloud Subscription,Debit,-2.99,10214.33
+2025-03-28,Gas Station BP,Debit,-49.85,10164.48
+2025-03-29,Food Delivery App,Debit,-41.60,10122.88
+2025-03-30,Adobe Creative Cloud Subscription,Debit,-54.99,10067.89
+2025-03-31,Restaurant Lunch,Debit,-36.40,10031.49
+2025-04-01,Rent Payment,Debit,-1800.00,8231.49
+2025-04-02,Internet Bill,Debit,-85.00,8146.49
+2025-04-03,LinkedIn Premium Subscription,Debit,-39.99,8106.50
+2025-04-04,Taxi Ride,Debit,-28.75,8077.75
+2025-04-05,Grocery Store,Debit,-96.30,7981.45
+2025-04-06,Spotify Subscription,Debit,-9.99,7971.46
+2025-04-07,Electronics Online Store,Debit,-499.00,7472.46
+2025-04-08,Insurance Payment,Debit,-265.00,7207.46
+2025-04-09,Gas Station Exxon,Debit,-52.40,7155.06
+2025-04-10,Netflix Subscription,Debit,-15.99,7139.07
+2025-04-11,Coffee Shop,Debit,-7.85,7131.22
+2025-04-12,Cloud Storage Subscription,Debit,-19.99,7111.23
+2025-04-13,Bookstore Purchase,Debit,-58.40,7052.83
+2025-04-14,Monthly Bonus,Credit,500.00,7552.83
